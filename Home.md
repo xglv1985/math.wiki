@@ -1,6 +1,7 @@
 Welcome to the math wiki!
 
-this projects provides:
+This projects provides:
+
 1.the solutions of some classical mathematical problems, and so far they are: 
 (1)hidden markov model
 
